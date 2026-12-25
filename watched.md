@@ -7,3 +7,4 @@
 | 3 | The Dark Knight | 2008 |
 | 4 | RRR | 2022 |
 | 5 | Avengers: Endgame | 2019 |
+| 6 | Avatar | 2009 |
